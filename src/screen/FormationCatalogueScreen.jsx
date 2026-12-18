@@ -4,7 +4,7 @@ import FormationCard from "../component/FormationCard";
 import ErrorState from "../component/ErrorState";
 import useFormation from "../hook/useFormation";
 
-function FormationsListScreen() {
+const FormationsListScreen = () => {
     const { isIdle, isLoading, isError, formations, fetchFormations } = useFormation();
 
     useEffect(() => {
