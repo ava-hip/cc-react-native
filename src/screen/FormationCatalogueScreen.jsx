@@ -18,7 +18,8 @@ const FormationsListScreen = () => {
         <View style={styles.container}>
             <FlatList
                 data={formations}
-                CellRendererComponent={() => <FormationCard />}
+                keyExtractor={(formation) => formation.slug}
+                CellRendererComponent={(item) => <FormationCard formation={item} />}
             />
         </View>
     );

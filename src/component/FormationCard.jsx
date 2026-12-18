@@ -1,12 +1,11 @@
-import { Pressable, StyleSheet, Text, View } from 'react-native'
-import React from 'react'
+import { Pressable, StyleSheet, Text } from 'react-native'
 import { useNavigation } from '@react-navigation/native'
 
-const FormationCard = ({slug}) => {
+const FormationCard = ({formation}) => {
   const navigation = useNavigation()
 
   return (
-    <Pressable onPress={() => navigation.navigate('FormationDetail')}>
+    <Pressable onPress={() => navigation.navigate('FormationDetail', { slug: formation.slug })}>
       <Text>FormationCard</Text>
     </Pressable>
   )
