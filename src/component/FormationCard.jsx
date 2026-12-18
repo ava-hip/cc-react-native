@@ -1,14 +1,16 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { Pressable, StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 
-const FormationCard = () => {
+const FormationCard = ({navigation, slug}) => {
   return (
-    <View>
+    <Pressable onPress={() => navigation.navigate('FormationDetail')}>
       <Text>FormationCard</Text>
-    </View>
+    </Pressable>
   )
 }
 
 export default FormationCard
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+
+})
