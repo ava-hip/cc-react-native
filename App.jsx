@@ -1,27 +1,13 @@
-import { StyleSheet, View, FlatList } from 'react-native';
-import { useState } from 'react';
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { NavigationContainer } from "@react-navigation/native";
+import RootNavigator from './src/navigation/RootNavigator';
 
 export default function App() {
-  const [formations, setFormations] = useState([]);
-
-  const fetchFormations = async () => {
-    const ctr = AbortController();
-  }
-
   return (
-    <View style={styles.container}>
-      <FlatList
-        
-      />
-    </View>
+    <SafeAreaProvider>
+      <NavigationContainer>
+        <RootNavigator />
+      </NavigationContainer>
+    </SafeAreaProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
