@@ -5,7 +5,7 @@ export default function App() {
   const [formations, setFormations] = useState([]);
 
   const fetchFormations = async () => {
-    
+    const ctr = AbortController();
   }
 
   return (
