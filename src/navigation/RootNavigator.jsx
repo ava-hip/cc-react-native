@@ -19,7 +19,9 @@ function RootNavigator() {
                 name="Catalogue"
                 component={FormationCatalogueScreen}
                 options={{title: "Catalogue" }}
-            />
+            >
+                
+            </Stack.Screen>
             <Stack.Screen
                 name="FormationDetail"
                 component={FormationDetailScreen}
