@@ -7,7 +7,7 @@ const AppHeader = ({ navigation, back, options }) => {
     const backLabel = options.headerBackTitle ?? back?.title;
 
     return (
-        <View style={[styles.container, { paddingTop: insets.top + 8 }]}>
+        <View style={[styles.container, { paddingTop: insets.top + 12 }]}>
             {back ? (
                 <Pressable
                     onPress={navigation.goBack}
@@ -20,15 +20,13 @@ const AppHeader = ({ navigation, back, options }) => {
                     <Text style={styles.backLabel}>{backLabel}</Text>
                 </Pressable>
             ) : (
-                <View
-                    style={[styles.container, { paddingTop: insets.top + 8 }]}
-                >
+                <>
                     <Text style={styles.logoLarge}>dawan.</Text>
                     <View style={styles.badge}>
                         <View style={styles.badgeDot} />
                         <Text style={styles.badgeText}>Catalogue Dawan</Text>
                     </View>
-                </View>
+                </>
             )}
         </View>
     );
@@ -38,6 +36,7 @@ export default AppHeader;
 
 const styles = StyleSheet.create({
     container: {
+        width: "100%",
         flexDirection: "row",
         alignItems: "center",
         justifyContent: "space-between",
